@@ -19,7 +19,7 @@ an MP4. You approve a few check frames along the way.
 ## Start
 **Easiest:** open Claude Code in an empty folder and paste:
 
-> Clone https://github.com/LBseventeen/UNCUT-Kit into this folder, then make me a documentary about ___ in its style.
+> Clone https://github.com/uncut-dox/UNCUT-Kit into this folder, then make me a documentary about ___ in its style.
 
 **Or:** click the green **Code → Download ZIP** button above, unzip it, open the folder in Claude Code and
 say **"Make me a documentary about ___ in this style."**
